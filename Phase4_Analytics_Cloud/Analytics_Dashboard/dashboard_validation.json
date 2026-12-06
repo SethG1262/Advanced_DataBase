@@ -1,0 +1,58 @@
+{
+  "live": {
+    "market_counts": {
+      "Calgary": {
+        "sales": 60,
+        "sale_to_ask": "98.11%"
+      },
+      "Airdrie": {
+        "sales": 20,
+        "sale_to_ask": "97.89%"
+      },
+      "Cochrane": {
+        "sales": 20,
+        "sale_to_ask": "97.87%"
+      },
+      "All markets": {
+        "sales": 100,
+        "sale_to_ask": "98.02%"
+      }
+    },
+    "default_value_cad": 54205030,
+    "default_below_ask_pct": 67,
+    "charts": [
+      "monthly value and volume",
+      "price outcome",
+      "city by type"
+    ],
+    "page_errors": []
+  },
+  "offline": {
+    "market_counts": {
+      "Calgary": {
+        "sales": 60,
+        "sale_to_ask": "98.11%"
+      },
+      "Airdrie": {
+        "sales": 20,
+        "sale_to_ask": "97.89%"
+      },
+      "Cochrane": {
+        "sales": 20,
+        "sale_to_ask": "97.87%"
+      },
+      "All markets": {
+        "sales": 100,
+        "sale_to_ask": "98.02%"
+      }
+    },
+    "default_value_cad": 54205030,
+    "default_below_ask_pct": 67,
+    "charts": [
+      "monthly value and volume",
+      "price outcome",
+      "city by type"
+    ],
+    "page_errors": []
+  }
+}
