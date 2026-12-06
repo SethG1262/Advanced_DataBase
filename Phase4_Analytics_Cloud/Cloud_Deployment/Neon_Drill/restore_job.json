@@ -1,0 +1,9 @@
+{
+  "tool": "pgAdmin 4 9.17",
+  "job": "restore",
+  "job_id": "261205075627392902",
+  "exit_code": 0,
+  "start_time": "2026-12-05 07:56:27.555189 +0000",
+  "end_time": "2026-12-05 07:56:31.421549 +0000",
+  "archive": "TRE_neon_20261205.backup"
+}

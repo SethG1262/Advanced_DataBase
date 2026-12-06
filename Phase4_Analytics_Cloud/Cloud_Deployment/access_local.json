@@ -1,0 +1,6 @@
+{
+  "role": "tre_p4_bi",
+  "dashboard_select_rows": 100,
+  "fact_select_allowed": false,
+  "fact_update_allowed": false
+}

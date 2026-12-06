@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "branch": "br-misty-mud-bcrs6lxs",
+  "database": "neondb",
+  "verified_tls": true,
+  "server_version": 180007,
+  "tool": "pgAdmin 4 9.17",
+  "archive": "TRE_neon_20261205.backup",
+  "archive_bytes": 11404,
+  "archive_sha256": "25360fdd14cf34467b70ab4272b53e20ccf5afb35277113ccf204ccf3277a1db",
+  "recovery_point_utc": "2026-12-05T07:56:18.771899+00:00",
+  "recovery_point_basis": "Last confirmed data point under share locks immediately before the pgAdmin backup job. Writes paused. Conservative backup age.",
+  "fault_start_utc": "2026-12-05T07:56:26.092641+00:00",
+  "recovery_verified_utc": "2026-12-05T07:56:32.375164+00:00",
+  "achieved_rpo_seconds": 7.321,
+  "achieved_rto_seconds": 6.283,
+  "lost_fact_rows": 0,
+  "baseline_equal": true,
+  "sha256_all_tables_match": true,
+  "production_equal_before_and_after": true,
+  "bi_read_rows": 100,
+  "bi_update_allowed": false
+}

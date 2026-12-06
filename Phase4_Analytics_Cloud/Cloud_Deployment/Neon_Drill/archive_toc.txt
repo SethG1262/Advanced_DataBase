@@ -1,0 +1,33 @@
+;
+; Archive created at 2026-12-05 01:56:19
+;     dbname: neondb
+;     TOC Entries: 22
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.7 (3190d2f)
+;     Dumped by pg_dump version: 18.4
+;
+;
+; Selected TOC Entries:
+;
+6; 2615 24585 SCHEMA - tre_dw neondb_owner
+220; 1259 24586 TABLE tre_dw dim_date neondb_owner
+221; 1259 24594 TABLE tre_dw dim_property neondb_owner
+222; 1259 24602 TABLE tre_dw fact_sale neondb_owner
+3459; 0 0 COMMENT tre_dw TABLE fact_sale neondb_owner
+223; 1259 24614 VIEW tre_dw dashboard_sales neondb_owner
+224; 1259 24619 TABLE tre_dw dim_agent neondb_owner
+3452; 0 24619 TABLE DATA tre_dw dim_agent neondb_owner
+3449; 0 24586 TABLE DATA tre_dw dim_date neondb_owner
+3450; 0 24594 TABLE DATA tre_dw dim_property neondb_owner
+3451; 0 24602 TABLE DATA tre_dw fact_sale neondb_owner
+3297; 2606 24625 CONSTRAINT tre_dw dim_agent dim_agent_pkey neondb_owner
+3291; 2606 24627 CONSTRAINT tre_dw dim_date dim_date_pkey neondb_owner
+3293; 2606 24629 CONSTRAINT tre_dw dim_property dim_property_pkey neondb_owner
+3295; 2606 24631 CONSTRAINT tre_dw fact_sale fact_sale_pkey neondb_owner
+3298; 2606 24632 FK CONSTRAINT tre_dw fact_sale fact_sale_agent_id_fkey neondb_owner
+3299; 2606 24637 FK CONSTRAINT tre_dw fact_sale fact_sale_date_key_fkey neondb_owner
+3300; 2606 24642 FK CONSTRAINT tre_dw fact_sale fact_sale_property_id_fkey neondb_owner

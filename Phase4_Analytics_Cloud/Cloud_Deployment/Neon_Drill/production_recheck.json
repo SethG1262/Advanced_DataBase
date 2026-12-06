@@ -1,0 +1,89 @@
+{
+  "console_source": "Neon Console > Overview and Branches, 2026-12-05, transcribed",
+  "plan": "Free",
+  "region": "AWS US East 1 (N. Virginia)",
+  "production_storage_MB": 32.21,
+  "compute_range_CU": [
+    0.25,
+    2
+  ],
+  "project_display_since_2026_12_05": "0 CU-hrs (rounded display)",
+  "production_status_at_console_check": "Active",
+  "initial_check": {
+    "connect_plus_first_check_ms": 564.81,
+    "three_warm_checks_ms": [
+      63.98,
+      63.82,
+      62.85
+    ],
+    "database_size_bytes": 7979008
+  },
+  "connect_plus_first_check_ms": 555.39,
+  "checks": {
+    "known.sale_1": "1|2026-01-21|1|1|1|283250.00|269087.50",
+    "rows.dim_agent": "100",
+    "rows.dim_date": "243",
+    "rows.dim_property": "200",
+    "rows.fact_sale": "100",
+    "total.sale_price_cad": "54205030.00"
+  },
+  "repeat_ms": [
+    62.41,
+    66.02,
+    60.89,
+    67.34,
+    130.08
+  ],
+  "repeat_mean_ms": 77.35,
+  "repeat_median_ms": 66.02,
+  "utc": "2026-12-05 08:04:03.144883+00:00",
+  "database_bytes": 7987200,
+  "backend_tls_version": null,
+  "read_only": "on",
+  "client_tls_active": true,
+  "client_sslmode": "verify-full",
+  "bi": {
+    "role": "tre_p4_bi",
+    "sales": 100,
+    "closed_cad": "54205030.00",
+    "asked_cad": "55302500.00",
+    "close_to_ask_pct": "98.02",
+    "direct_read": false,
+    "can_insert": false,
+    "can_update": false,
+    "can_delete": false,
+    "can_create": false
+  },
+  "market": [
+    {
+      "municipality": "Airdrie",
+      "n": 20,
+      "ratio_pct": "97.89"
+    },
+    {
+      "municipality": "Calgary",
+      "n": 60,
+      "ratio_pct": "98.11"
+    },
+    {
+      "municipality": "Cochrane",
+      "n": 20,
+      "ratio_pct": "97.87"
+    }
+  ],
+  "summer": [
+    {
+      "month_start": "2026-06-01",
+      "sales": 15,
+      "total": "11775720.00",
+      "mean_price": "785048.00"
+    },
+    {
+      "month_start": "2026-07-01",
+      "sales": 15,
+      "total": "5125807.50",
+      "mean_price": "341720.50"
+    }
+  ],
+  "direct_read_denied_sqlstate": "42501"
+}

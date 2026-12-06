@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-06T02:39:43.144270+00:00",
+  "scope": "Neon production / neondb",
+  "probe_method": "Read-write transactions with rollback, zero-row DML, no committed changes. SQLSTATE 42501 indicates insufficient privilege.",
+  "direct": {
+    "tls": true,
+    "sslmode": "verify-full",
+    "login": "tre_dashboard",
+    "default_read_only": "on",
+    "timeout": "15s",
+    "roles": [
+      "tre_p4_bi"
+    ],
+    "role": "tre_p4_bi",
+    "view_rows": 100,
+    "closed_cad": "54205030.00",
+    "tre_dashboard": {
+      "fact_select": "42501",
+      "fact_insert": "42501",
+      "fact_update": "42501",
+      "fact_delete": "42501",
+      "create_table": "42501",
+      "owner_switch": "42501",
+      "view_without_role": "42501",
+      "view_dml_or_public_create": false
+    },
+    "tre_p4_bi": {
+      "fact_select": "42501",
+      "fact_insert": "42501",
+      "fact_update": "42501",
+      "fact_delete": "42501",
+      "create_table": "42501",
+      "owner_switch": "42501",
+      "view_dml_or_public_create": false
+    }
+  },
+  "pooled": {
+    "tls": true,
+    "sslmode": "verify-full",
+    "login": "tre_dashboard",
+    "default_read_only": "on",
+    "timeout": "15s",
+    "roles": [
+      "tre_p4_bi"
+    ],
+    "role": "tre_p4_bi",
+    "view_rows": 100,
+    "closed_cad": "54205030.00",
+    "tre_dashboard": {
+      "fact_select": "42501",
+      "fact_insert": "42501",
+      "fact_update": "42501",
+      "fact_delete": "42501",
+      "create_table": "42501",
+      "owner_switch": "42501",
+      "view_without_role": "42501",
+      "view_dml_or_public_create": false
+    },
+    "tre_p4_bi": {
+      "fact_select": "42501",
+      "fact_insert": "42501",
+      "fact_update": "42501",
+      "fact_delete": "42501",
+      "create_table": "42501",
+      "owner_switch": "42501",
+      "view_dml_or_public_create": false
+    }
+  },
+  "baseline_checks_before_and_after": {
+    "known.sale_1": "1|2026-01-21|1|1|1|283250.00|269087.50",
+    "rows.dim_agent": "100",
+    "rows.dim_date": "243",
+    "rows.dim_property": "200",
+    "rows.fact_sale": "100",
+    "total.sale_price_cad": "54205030.00"
+  }
+}

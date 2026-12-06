@@ -1,0 +1,7 @@
+metric,value
+known.sale_1,1|2026-01-21|1|1|1|283250.00|269087.50
+rows.dim_agent,100
+rows.dim_date,243
+rows.dim_property,200
+rows.fact_sale,100
+total.sale_price_cad,54205030.00

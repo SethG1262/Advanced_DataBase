@@ -1,0 +1,9 @@
+{
+  "scope": "Isolated local PostgreSQL test only",
+  "server_version": 180006,
+  "login": "tre_dashboard",
+  "default_read_only": "on",
+  "view_rows": 100,
+  "fact_read_denied": "42501",
+  "dashboard_ok": true
+}

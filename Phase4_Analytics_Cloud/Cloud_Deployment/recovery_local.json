@@ -1,0 +1,15 @@
+{
+  "environment": "local PostgreSQL disposable copy",
+  "method": "pg_dump / pg_restore custom archive",
+  "quiesced": true,
+  "snapshot_utc": "2026-12-03T02:25:37.343104+00:00",
+  "fault_utc": "2026-12-03T02:25:37.621048+00:00",
+  "verified_utc": "2026-12-03T02:25:37.959570+00:00",
+  "achieved_rpo_seconds": 0.278,
+  "lost_fact_rows": 0,
+  "achieved_rto_seconds": 0.338,
+  "baseline_equal": true,
+  "all_table_fingerprints_equal": true,
+  "bi_view_restored": true,
+  "backup_bytes": 10061
+}
