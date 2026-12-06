@@ -1,0 +1,36 @@
+{
+  "server_version": "18.6",
+  "phase3_commit": "f5deb62bc08a27750d5d463c3036587708a86ec4",
+  "runs": [
+    {
+      "run": 1,
+      "source_sales": "100",
+      "fact_rows": "100",
+      "distinct_sales": "100",
+      "total_cad": "54205030.00",
+      "fingerprints": {
+        "dim_agent": "adff269572cc274b4a1ff217b17ff411",
+        "dim_date": "9b28840cdb3291304191a1ab0ac2499d",
+        "dim_property": "a07a65c25f19727136f00ce64013c82f",
+        "fact_sale": "ad173b760fd87e4a981452139928acaf"
+      }
+    },
+    {
+      "run": 2,
+      "source_sales": "100",
+      "fact_rows": "100",
+      "distinct_sales": "100",
+      "total_cad": "54205030.00",
+      "fingerprints": {
+        "dim_agent": "adff269572cc274b4a1ff217b17ff411",
+        "dim_date": "9b28840cdb3291304191a1ab0ac2499d",
+        "dim_property": "a07a65c25f19727136f00ce64013c82f",
+        "fact_sale": "ad173b760fd87e4a981452139928acaf"
+      }
+    }
+  ],
+  "facts_compared": 100,
+  "fact_field_mismatches": 0,
+  "json_features_checked": 200,
+  "ev_feature_mismatches": 0
+}
