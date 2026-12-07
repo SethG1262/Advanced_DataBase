@@ -13,7 +13,7 @@ The project will include designing an EER model, creating the PostgreSQL databas
 | Phase 1 | EER diagrams, relational schema, data dictionary, business rules and modelling report | [Phase 1 modelling](Phase1_Modelling/README.md) |
 | Phase 2 | PostgreSQL implementation, sample data, business rules, query portfolio, JSONB mapping and Firestore prototype | [Phase 2 implementation](Phase2_Implementation/README.md) |
 | Phase 3 | Object-oriented mapping, JSONB features, text embeddings, search evaluation and final report | [Phase 3 implementation](Phase3_Implementation/README.md) |
-| Phase 4 | Sales warehouse, ETL, Plotly dashboard, Neon deployment and recovery tests | [Phase 4 analytics and cloud administration](Phase4_Analytics_Cloud/README.md) |
+| Phase 4 | Sales warehouse, ETL, Plotly dashboard, Neon deployment and recovery tests | [Phase 4 analytics and cloud administration](Phase4_Analytics_Cloud/README.md) · [Final report (PDF)](Phase4_Analytics_Cloud/Technical_Report/TRE_Phase4_Report.pdf) |
 
 ## Repository structure
 

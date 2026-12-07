@@ -2,7 +2,7 @@
 
 DBAD-4000, Group 6. The Phase 4 warehouse was deployed to Neon PostgreSQL 18.7 in AWS US East (N. Virginia) on December 5, 2026. The [cloud baseline](Cloud_Deployment/baseline_neon.csv) matched all six local checks. The [pgAdmin cloud drill](Cloud_Deployment/Neon_Drill/recovery_neon.json) restored all 100 sales on an isolated Neon branch. The daily reporting targets are RPO ≤ 24 hours and RTO ≤ 60 minutes. Recovery took 6.283 seconds. The last confirmed data point was 7.321 seconds old at failure.
 
-**Start here:** [interactive dashboard](Analytics_Dashboard/sales_dashboard.html) · [dashboard screenshot](Analytics_Dashboard/dashboard.png) · [data flow diagram](Cloud_Deployment/real_estate_data_flow.png) · [cloud runbook](Cloud_Deployment/RUNBOOK.md).
+**Start here:** [Final technical report (PDF)](Technical_Report/TRE_Phase4_Report.pdf) · [interactive dashboard](Analytics_Dashboard/sales_dashboard.html) · [dashboard screenshot](Analytics_Dashboard/dashboard.png) · [data flow diagram](Cloud_Deployment/real_estate_data_flow.png) · [cloud runbook](Cloud_Deployment/RUNBOOK.md).
 
 ## Source and environment
 
@@ -55,7 +55,7 @@ The live dashboard uses loopback port 8050 by default. The published time scope 
 | ETL | Transactional load, [row-level checks](ETL/verify.sql) and [two-run results](ETL/validation_local.json) |
 | Analytics_Dashboard | Plotly/Dash source, SQL, interactive export, screenshot and live/offline filter test results |
 | Cloud_Deployment | Architecture, role grants, baseline check, archive, cloud collector, runbook plus local and Neon recovery evidence |
-| Technical_Report | Reserved for the final technical report |
+| Technical_Report | [Final technical report (PDF, 8 pages)](Technical_Report/TRE_Phase4_Report.pdf) |
 
 The local fixture has 243 dates, 200 properties, 100 agents and 100 completed sales totalling CAD 54,205,030.00. The fixed record is sale 1 on January 21, 2026, asking CAD 283,250.00 and closing at CAD 269,087.50. The [local drill log](Cloud_Deployment/recovery_local.json) includes measured times. The [cloud runbook](Cloud_Deployment/RUNBOOK.md) links the backup and restore jobs, failure record and validation results.
 
