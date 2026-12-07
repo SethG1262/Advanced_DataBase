@@ -51,7 +51,8 @@ The drill used pgAdmin 4 v9.17 background jobs on Windows. We paused writes with
 | Fault | 07:56:26.092641 UTC, [check failed with SQLSTATE 42P01](Neon_Drill/fault.json) |
 | Recovery | [Restore job](Neon_Drill/restore_job.json) exited 0. After grants and validation, BI access passed at 07:56:32.375164 UTC. See [restore log](Neon_Drill/restore.log). |
 | Integrity | [Baseline](Neon_Drill/baseline.csv) and [restored checks](Neon_Drill/restored.csv) matched. All 100 sale IDs and all four table hashes matched [before](Neon_Drill/before.json) and [after](Neon_Drill/after.json). |
-| Access | The BI role read 100 sales and lacked UPDATE on the fact table. Individual team access still needs confirmation. |
+| BI database access | The BI role read 100 sales and lacked UPDATE on the fact table. |
+| Neon team access (December 7, 2026) | The Neon project member list confirmed effective `ADMIN` access for all four team members. Three organization Collaborators have explicit Project Admin grants. The fourth member inherits Project Admin access through the organization Admin role. |
 | [Recovery metrics](Neon_Drill/recovery_neon.json) | RTO 6.283 s through verification. Conservative RPO 7.321 s from the last confirmed point to fault. Zero lost sales. |
 
 ### Operations decision
@@ -65,7 +66,7 @@ On December 5 at 08:04 UTC, [a second production sample](Neon_Drill/production_r
 1. Apply [roles.sql](roles.sql) as owner. For a fresh, dedicated login only, run [bi_login.sql](bi_login.sql) once. This optional script stops if the name exists. The dedicated login was [tested locally](bi_login_local_test.json) and then provisioned on Neon production. Skip creation on the existing deployment.
 2. For a new deployment, set a unique random password using a provider-supported secure password prompt over verified TLS. Keep passwords out of query history and logs. Store the pooled connection privately in `TRE_BI_URL` in the process environment or a user-restricted `.env.bi.local` file. The dashboard refuses any other login. Keep the direct owner connection separate for administration.
 3. Connect as the dedicated login, run [verify_bi.sql](verify_bi.sql) and confirm the view returns 100 sales with all five privilege flags false. Check the dashboard with all markets and each city. If the role switch fails, correct membership before retrying. Do not grant blanket table access.
-4. Record each member's actual access in a private team register. Confirm the intended cloud project opens and the permitted task succeeds. Record date, scope and reviewer. Remove unneeded access after assessment. One visible organization member does not establish the access status of each student.
+4. Record each member's actual access in a private team register. Confirm the intended cloud project opens and the permitted task succeeds. Record date, scope and reviewer. Remove unneeded access after assessment. Check each member’s effective project permission and grant source in Neon separately from the dashboard login tests.
 
 Before introducing real records, document purpose, approved hosting locations, permitted recipients, deletion deadlines and backup access. Verify storage encryption and restore-key custody. If a credential leaks, revoke it, rotate dependent secrets and inspect access records before bringing the dashboard back online.
 
